@@ -1,0 +1,60 @@
+MY DEAR — ASSETS
+
+Fotos fornecidas pelo usuário. Recortes de catálogo são derivados das páginas originais, em baixa resolução, e podem conter numeração original. Não invente SKUs nem atribua preços a fotos complementares. Não há foto limpa do interior. Use os arquivos de fontes como referência, não como layout.
+
+identidade/logo-oficial.webp — Logo oficial enviada
+identidade/favicon-aprovado.png — Símbolo de selo floral aprovado
+identidade/or7-marca-dagua.webp — Marca d’água enviada por último
+fotos/louie-jardim.webp — Louie com jornal no jardim
+fotos/louie-jornal.webp — Louie junto ao jornal
+fotos/arranjo-branco-verde.webp — Arranjo em caixa branca; sem SKU confirmado
+fotos/arranjo-vaso-vidro.webp — Arranjo em vaso e embalagem de campanha; foto complementar
+fotos/buque-tulipas-vermelhas.webp — Buquê de tulipas vermelhas; sem tamanho confirmado
+fotos/buque-tulipas-rosa-vermelho.webp — Buquê de tulipas; sem tamanho confirmado
+fotos/buque-branco-roxo.webp — Buquê branco e roxo; sem tamanho confirmado
+fotos/buque-colorido.webp — Buquê floral misto; sem tamanho confirmado
+fotos/fachada.webp — Fachada fornecida
+fontes/catalogo/hand-tied.webp — Página original do catálogo; fonte, não interface
+fontes/catalogo/jornal.webp — Página original do catálogo; fonte, não interface
+fontes/catalogo/dear-bag.webp — Página original do catálogo; fonte, não interface
+fontes/catalogo/dear-letter.webp — Página original do catálogo; fonte, não interface
+fontes/catalogo/flower-glass.webp — Página original do catálogo; fonte, não interface
+fontes/catalogo/cartao-postal.webp — Página original do catálogo; fonte, não interface
+fontes/catalogo/velas.webp — Página original do catálogo; fonte, não interface
+fontes/catalogo/conjuntos.webp — Página original do catálogo; fonte, não interface
+fontes/catalogo/conjuntos-desidratados.webp — Página original do catálogo; fonte, não interface
+fontes/catalogo/adicionais.webp — Página original do catálogo; fonte, não interface
+fontes/catalogo/pedidos-entregas-pagamentos.webp — Página original do catálogo; fonte, não interface
+fontes/catalogo/corporativo.webp — Página original do catálogo; fonte, não interface
+fontes/stories/proposito.webp — Publicação institucional fornecida
+fontes/stories/endereco-horario-anterior.webp — Publicação institucional fornecida
+fontes/stories/pronta-entrega.webp — Publicação institucional fornecida
+fontes/stories/arranjos-unicos.webp — Publicação institucional fornecida
+fontes/stories/somos-mensageiros.webp — Publicação institucional fornecida
+fontes/stories/louie.webp — Publicação institucional fornecida
+fontes/horarios.webp — Quadro de horários adotado no protótipo
+fontes/avaliacoes.webp — Nota 5,0 e 493 avaliações na captura
+catalogo_recortes/hand-tied-mini.webp — Mini; recorte do catálogo, 230×300px.
+catalogo_recortes/hand-tied-pequeno.webp — Pequeno; recorte do catálogo, 230×300px.
+catalogo_recortes/hand-tied-medio.webp — Médio; recorte do catálogo, 231×217px.
+catalogo_recortes/hand-tied-grande.webp — Grande; recorte do catálogo, 256×217px.
+catalogo_recortes/hand-tied-enorme.webp — Enorme; recorte do catálogo, 248×219px.
+catalogo_recortes/jornal-my-dear.webp — Jornal My Dear; recorte do catálogo, 409×457px.
+catalogo_recortes/jornal-detalhe.webp — Detalhe do jornal; recorte do catálogo, 315×276px.
+catalogo_recortes/dear-bag-com-macarons.webp — Dear Bag com macarons; recorte do catálogo, 455×390px.
+catalogo_recortes/dear-bag-sem-macarons.webp — Dear Bag sem macarons; recorte do catálogo, 230×195px.
+catalogo_recortes/dear-bag-personalizacao.webp — Bolsas com alças personalizadas; recorte do catálogo, 273×125px.
+catalogo_recortes/dear-letter.webp — Dear Letter; recorte do catálogo, 432×358px.
+catalogo_recortes/dear-letter-variacao.webp — Dear Letter, outra composição; recorte do catálogo, 273×271px.
+catalogo_recortes/flower-glass.webp — Flower Glass; recorte do catálogo, 253×335px.
+catalogo_recortes/flower-glass-variacao.webp — Flower Glass na embalagem; recorte do catálogo, 271×284px.
+catalogo_recortes/cartao-postal.webp — Cartões com flores desidratadas; recorte do catálogo, 237×217px.
+catalogo_recortes/sacola-presente.webp — Sacola de presente; recorte do catálogo, 143×140px.
+catalogo_recortes/velas-artesanais.webp — Velas coletivas, formatos variados; recorte do catálogo, 365×394px.
+catalogo_recortes/conjunto-01.webp — Conjunto 01; número original na foto; recorte do catálogo, 329×342px.
+catalogo_recortes/conjunto-02.webp — Conjunto 02; número original na foto; recorte do catálogo, 345×342px.
+catalogo_recortes/conjunto-03.webp — Conjunto 03; número original na foto; recorte do catálogo, 320×339px.
+catalogo_recortes/conjunto-04.webp — Conjunto 04; número original na foto; recorte do catálogo, 334×339px.
+catalogo_recortes/ursinhos.webp — Ursinhos coletivos; recorte do catálogo, 308×332px.
+catalogo_recortes/doces-e-bebida.webp — Adicionais coletivos, não SKU individual; recorte do catálogo, 273×332px.
+catalogo_recortes/corporativo.webp — Composições corporativas; recorte do catálogo, 437×191px.
